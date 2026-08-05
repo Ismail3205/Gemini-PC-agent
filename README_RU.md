@@ -1,4 +1,4 @@
-[ [English](README.md) | **Русский** ]
+[ [English](./README.md) | **Русский** ]
 
 ---
 # Gemini PC Agent
