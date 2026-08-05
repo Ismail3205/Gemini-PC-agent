@@ -1,3 +1,6 @@
+[ **English** | [Русский](README_RU.md) ]
+
+---
 # Gemini PC Agent
 
 Desktop AI agent for Windows with a window interface (CustomTkinter).
